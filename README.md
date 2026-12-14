@@ -1,2 +1,46 @@
-# software-engineering-portfolio
-Software engineering portfolio showcasing C++ projects, programming coursework, and continued development in computer science.
+# Software Engineering Portfolio
+
+## About Me
+
+I am a Computer Science student at Western Governors University (WGU), working toward my bachelor's degree.
+
+I am developing my programming skills through C and C++ coursework, with a focus on object-oriented programming, software development, problem-solving, and testing.
+
+My professional background includes more than seven years of experience in transportation, logistics, and operations. These experiences have strengthened my attention to detail, communication, organization, and ability to solve problems.
+
+My goal is to continue developing as a software engineer and apply my technical skills to real-world engineering challenges.
+
+## Technical Skills
+
+- **Programming Languages:** C and C++ (currently studying)
+- **Development Environment:** Microsoft Visual Studio
+- **Programming Concepts:** Classes, objects, functions, arrays, constructors, and destructors
+- **Other Skills:** Debugging, testing, documentation, and problem-solving
+
+## Featured Projects
+
+### C++ Student Roster Management System
+**Status:** In Progress
+
+A C++ application developed as part of my Computer Science studies at WGU.
+
+Project features include:
+- Adding and removing student records
+- Displaying student information
+- Calculating average course days
+- Using classes and object-oriented programming
+- Testing program functionality and output
+
+## Education
+
+**Western Governors University**
+Bachelor's Degree in Computer Science — In Progress
+
+**Onondaga Community College**
+Associate of Science in Music — 2018
+
+## Career Goals
+
+I am seeking opportunities to grow my software engineering skills, gain hands-on development experience, and contribute to engineering projects.
+
+I am particularly interested in software development, testing, and technology supporting aerospace, defense, and other advanced applications.

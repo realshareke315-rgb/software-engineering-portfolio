@@ -47,3 +47,23 @@ The application manages student records and demonstrates object-oriented program
 Developed as part of my ongoing Computer Science education at WGU.
 
 This project demonstrates my continued development of C++ programming and software engineering skills.
+
+## How to Run the Program
+
+1. Download or clone this repository to your computer.
+2. Open Microsoft Visual Studio.
+3. Create or open a C++ Console Application.
+4. Add the project source files:
+   - main.cpp
+   - student.cpp
+   - roster.cpp
+5. Include the corresponding header files:
+   - degree.h
+   - student.h
+   - roster.h
+6. Build the solution.
+7. Run the program.
+
+## Author
+
+Computer Science Student | Western Governors University

@@ -22,6 +22,8 @@ My goal is to continue developing as a software engineer and apply my technical 
 ### C++ Student Roster Management System
 **Status:** In Progress
 
+[View C++ Student Roster Project](./Cpp-Student-Roster/)
+
 A C++ application developed as part of my Computer Science studies at WGU.
 
 Project features include:

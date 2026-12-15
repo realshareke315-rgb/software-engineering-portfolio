@@ -67,3 +67,17 @@ This project demonstrates my continued development of C++ programming and softwa
 ## Author
 
 Computer Science Student | Western Governors University
+
+## Program Execution
+The student Roster application was successfully built and executed in Microsoft Visual Studio
+
+### Features Demonstrated
+- Average course days calculation
+- Displaying students by degree program
+- Removing student records
+- Handling duplicate removal attempts
+- Successful program execution
+
+### Program Output
+
+![Student Roster Program Output](./2026%20assessment%20resume!!!.png)

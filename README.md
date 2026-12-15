@@ -2,13 +2,15 @@
 
 ## About Me
 
-I am a Computer Science student at Western Governors University (WGU), working toward my bachelor's degree.
+I am a Computer Science student at Western Governors University (WGU), pursuing a bachelor's degree and developing my skills in software engineering and application development.
 
-I am developing my programming skills through C and C++ coursework, with a focus on object-oriented programming, software development, problem-solving, and testing.
+I am currently building my programming experience through C and C++ coursework, with a focus on object-oriented programming, data structures, problem-solving, debugging, and software development.
 
-My professional background includes more than seven years of experience in transportation, logistics, and operations. These experiences have strengthened my attention to detail, communication, organization, and ability to solve problems.
+My professional background includes more than seven years of experience in transportation, logistics, and operations. This experience has strengthened my communication, attention to detail, teamwork, and ability to solve problems in fast-paced environments.
 
-My goal is to continue developing as a software engineer and apply my technical skills to real-world engineering challenges.
+I enjoy learning new technologies, developing practical software solutions, and applying programming concepts to real-world challenges.
+
+My career goal is to become a software engineer and contribute to innovative technology projects, particularly in aerospace, defense, and other advanced technology industries.
 
 ## Technical Skills
 
